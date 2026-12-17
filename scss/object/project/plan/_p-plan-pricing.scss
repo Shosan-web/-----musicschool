@@ -1,0 +1,63 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-plan-pricing {
+    &__list {
+        margin-top: 4rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: 5.8rem;
+        @include pc {
+            margin-top: 3.7rem;
+            // ↑パーフェクトピクセルで微調整
+            flex-direction: row;
+            gap: 0 7.9rem;
+            align-items: initial;
+            justify-content: center;
+        }
+    }
+    &__item {
+        background: $font-color-attention;
+        width: 21rem;
+        height: 6rem;
+        display: grid;
+        place-content: center;
+        font-weight: $font-weight-bold;
+        color: $font-color-secondary;
+        font-size: 2rem;
+        line-height: calc( 33 / 20);
+        position: relative;
+        &:not(:last-of-type)::after {
+            content: "";
+            position: absolute;
+            // bottom: calc( (-19 * 2 - 18.5 / 2) * 0.1rem );
+            // ↑(親要素からの余白19px相当 * 上下の移動量2 - 疑似要素自体の高さ18.5px相当 / 疑似要素の高さにおける上下の移動量2) * remへ単位変換
+            top: calc(100% + 2.9rem);
+            // ↑top100%で下端に配置 + gap5.8remの半分である2.9remで上下中央配置
+            left: 50%;
+            width: 1.85rem;
+            height: 1.85rem;
+            transform: translate(-50%,-50%);
+            background:
+            linear-gradient( $font-color-primary, $font-color-primary) center / 100% 0.3rem no-repeat,
+            linear-gradient( $font-color-primary, $font-color-primary) center / 0.3rem 100% no-repeat ;
+            @include pc {
+                left: initial;
+                // bottom: calc( 16.5 / 2 * 0.1rem);
+                // ↑(親要素からの余白16.5px相当 * 上下の移動量2) * remへ単位変換
+                // right: calc( (-30.25 * 2 + 3 / 2) * 0.1rem );
+                // ↑(親要素からの余白30px相当 * 左右の移動量2 + 疑似要素自体の幅3px相当 / 疑似要素の幅における左右の移動量2) * remへ単位変換
+                top: calc(50% + 0.425rem);
+                // ↑top50%で上下中央に配置 + ((親要素の高さ60px相当 - ＋の要素自体の高さ18.5px相当/2) - 上からの余白25px相当)でデザインカンプの上下位置へ配置
+                left: calc(100% + 3.95rem);
+                // ↑left100%で右端に配置 + gap7.9remの半分である3.95remで左右中央配置
+
+                transform: translate(-50%,-50%);
+                }
+        }
+    }
+    &__description {
+        margin-top: 4.7rem;
+    }
+}

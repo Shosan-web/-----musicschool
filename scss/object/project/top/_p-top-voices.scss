@@ -1,0 +1,140 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-top-voices {
+    background: $font-color-attention;
+    padding-block: 4.6rem 5rem;
+    @include pc {
+        padding-block: 4.4rem 8rem;
+    }
+    &__heading {
+        color: $font-color-secondary;
+    }
+    &__slider-inner {
+        max-width: 500px;
+        width: 100%;
+        margin-inline: auto;
+        padding-inline: 2rem;
+        @include pc {
+            max-width: 980px;
+            padding-inline: 5rem;
+        }    
+    }
+    &__slider {
+        margin-top: 3.9rem;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        margin-inline: 0;
+        @include pc {
+            margin-top: 3.6rem;
+            grid-template-columns: 4.86rem minmax(0, 1fr) 4.86rem;
+            align-items: center;
+            margin-inline: -4.86rem;
+            // &__prev,&__nextの位置 微調整用
+            position: relative;
+        }
+    }
+    .swiper {
+        grid-area: 1 / 1;
+        min-width: 0;
+        width: 100%;
+        z-index: 0;
+        @include pc {
+            grid-area: auto;
+            grid-column: 2;
+        }
+    }
+    .swiper-slide {
+        width: 100%;
+        margin-right: 2rem;
+        @include pc {
+            width: calc(( 100% - 6rem) / 3);
+            margin-right: 3rem;
+        }
+    }
+    &__prev,
+    &__next {
+        grid-area: 1 / 1;
+        align-self: start;
+        transform: translateY( calc( 13.3rem - 0.7rem / 2));
+        // ↑要素の最上部を基準にした矢印までの高さ-矢印の太さ / 2
+        @include pc {
+            grid-area: auto;
+            transition: opacity 0.4s;
+            &:hover {
+                @media (any-hover: hover) {
+                    cursor: pointer;
+                    opacity: 0.7;
+                }
+            }
+        }
+    }
+    &__prev {
+        justify-self: start;
+        @include pc {
+            grid-column: 1;
+            justify-self: center;
+            // 位置 微調整用
+            position: absolute;
+            top: -0.3rem;
+            left: 0.5rem;
+        }
+    }
+    &__next {
+        justify-self: end;
+        @include pc {
+            grid-column: 3;
+            justify-self: center;
+            // 位置 微調整用
+            position: absolute;
+            top: -0.3rem;
+            right: 0.5rem;
+        }
+    }
+    &__card {
+        &:hover {
+            @media (any-hover: hover) {
+                cursor: pointer;
+            }
+        }
+        @include pc {
+            .p-top-voices-card__image {
+                overflow: hidden;
+            }
+            .p-top-voices-card__img {
+                object-fit:cover;
+                transition: transform 0.4s;
+            }
+            .p-top-voices-card__body {
+                transition: opacity 0.4s;
+            }
+            &:hover {
+                @media (any-hover: hover) {
+                    .p-top-voices-card__img {
+                        transform: scale(1.1);
+                    }
+                    .p-top-voices-card__body {
+                        opacity: 0.7;
+                    }
+                }
+            }
+        }
+    }
+    &-card__body {
+        margin-top: 2.7rem;
+        @include pc {
+            margin-top: 1.7rem;
+        }
+    }
+    &-card__title {
+        color: $font-color-secondary;
+        font-size: 2.2rem;
+        line-height: calc( 33 / 22);
+    }
+    &-card__text {
+        margin-top: 1rem;
+        color: $font-color-secondary;
+        font-size: 1.8rem;
+        line-height: calc( 30 / 18);
+    }
+}   

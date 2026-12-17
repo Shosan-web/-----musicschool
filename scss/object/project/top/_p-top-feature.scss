@@ -1,0 +1,23 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-top-feature {
+    background: $font-color-attention;
+    padding-block: 4.9rem 4rem;
+    @include pc {
+        padding-block: 6.8rem 6rem;
+    }
+    &__heading {
+        color: $font-color-secondary;
+    }
+    &__text {
+        margin-top: 1.4rem;
+        color: $font-color-secondary;
+        font-size: 1.8rem;
+        line-height: calc( 30 / 18);
+        text-align: center;
+        @include pc {
+            margin-top: 3rem;
+        }
+    }
+}

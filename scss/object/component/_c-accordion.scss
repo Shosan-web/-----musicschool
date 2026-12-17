@@ -1,0 +1,96 @@
+@use '../../foundation/variable' as *;
+@use '../../foundation/mixin' as *;
+@use "sass:math";
+
+.c-accordion {
+    &__item {
+        border-bottom: 0.05rem solid $font-color-primary;
+        &:first-of-type {
+            border-top: 0.05rem solid $font-color-primary;
+        }
+    }
+    &__answer {
+        display: none;
+        &--open {
+            display: block;
+        }
+    }
+    &__title-inner,
+    &__answer-inner {
+        padding-block: 1.7rem 0.8rem;
+        // ↑パーフェクトピクセルで微調整
+        display: flex;
+        align-items: center;
+        @include pc {
+            padding-block: 1.5rem;
+            padding-inline: 1.95rem 2.907rem;
+        }
+        &:hover {
+            @media (any-hover: hover ) {
+                cursor: pointer;
+            }
+        } 
+        &--single-line {
+            padding-block: 0.938rem 1.162rem;
+            @include pc {
+                padding-block: 1.5rem;
+            }
+            .c-accordion__icon {
+                margin-bottom: 0;
+            }
+        }
+    }
+    &__answer-inner {
+        background: $background-color-tertiary;
+    }
+    &__button,
+    &__text {
+        width: 23.3rem;
+        margin-left: 2.025rem;
+        @include pc {
+            font-size: 1.7rem;
+            line-height: calc( 30 / 17 );
+            flex: 1;
+            margin-left: 1rem;
+        }
+    }
+    &__button {
+        margin-right: 1.881rem;
+        @include pc {
+            margin-left: 1rem;
+        }
+        // &__title-innerにも指定しているが、指マークにならず記述。これでいいの？まとめられない？
+        &:hover {
+            @media (any-hover: hover ) {
+                cursor: pointer;
+            }
+        } 
+    }
+    &__text--answer {
+        font-weight: $font-weight-bold;
+        color: $font-color-attention;
+    }
+    &__icon {
+        width: 3.5rem;
+        height: 3.5rem;
+        align-self: center;
+        margin-bottom: calc( ( ( 15.46 - ( 60 - 35 ) / 2 ) ) * 2 * 0.1 * 1rem);
+        // ↑(アイコン下部の余白15.46px - ( 上下の余白全体60px - アイコンの高さ35px ) / 上下に分割するための2 ) )　*　上下分の移動分2 * remの値に変換する0.1 * 単位をremにする1rem
+        @include pc {
+            margin-bottom: 0;
+        }
+    }
+    &__arrow {
+        transition: transform 0.4s;
+        &.is-active {
+            transform: rotate(-180deg);
+        }
+    }
+    &__arrow--adjust {
+        margin-bottom: calc( 28.76 - 22 ) * 2 * 0.1 * 1rem;
+        // ↑(下部の余白28.7px - 上部の余白22px) * 上下の移動分2 * remの値に変換する0.1 * 単位をremにする1rem
+        @include pc {
+            margin-bottom: initial;
+        }
+    }
+}

@@ -1,0 +1,187 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-plan-prices {
+    margin-top: 3.8rem;
+    @include pc {
+        margin-top: 5.7rem;
+    }
+    &__area {
+        margin-top: calc(( 36 - ( 88.25 - 67)) * 0.1rem);
+        // ↑デザインカンプ上のベーシックプランの高さ36px相当 - ( おすすめスタンダードプランの高さ88.25px相当 - ベーシックプラン等の高さ67px相当 ) * 0.1remへ単位変換
+        padding-bottom: 1.7rem;
+        overflow: auto;
+        // white-space: nowrap;
+        // 標準スクロールバーの非表示
+        // firefox
+        scrollbar-width: none;
+        // IE・旧Edge
+        -ms-overflow-style: none;
+        // Chrome・Safari・Edge
+        &::-webkit-scrollbar {
+            display: none;
+        }
+        @include pc {
+            margin-top: 4.8rem;
+            padding-bottom: initial;
+        }
+    }
+    &__table {
+        border-collapse: collapse;
+        table-layout: fixed;
+        width: 67rem;
+        @include pc {
+            width: 88rem;
+        }
+    }
+    &__table-column {
+        width: 25%;
+    }
+    &__table-none {
+        empty-cells: hide;
+        border: none;
+    }
+    &__table-head {
+        vertical-align: bottom;
+        height: 6.6rem;
+        text-align: center;
+        border-bottom: 0.1rem $font-color-primary solid;
+        // ↑デザインカンプに線の指定はないが、きれいに見える。導入すべきか？要確認。
+        &--recommend {
+            border-bottom: 0.1rem $font-color-attention solid;
+            // ↑デザインカンプに線の指定はないが、きれいに見える。導入すべきか？要確認。
+        }        
+        &-text {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: $font-color-primary;
+            color: $font-color-secondary;
+            padding-block: 1rem 0.6rem;
+            // ↑パーフェクトピクセルで微調整
+            font-weight: $font-weight-bold;
+            font-size: 2rem;
+            line-height: calc( 25 /20);
+            @include pc {
+                line-height: calc( 33 /20);
+            }
+            &--recommend {
+                background: $font-color-attention;
+                padding-bottom: 0.5rem;
+                flex-direction: column;
+            }
+            &--recommend-label {
+                font-size: 1.7rem;
+                @include pc {
+                    line-height: calc( 33 /17);
+                }
+            }
+        }    
+    }
+    &__table-body {
+        border-bottom: 0.05rem $font-color-primary solid;
+    }
+    &__table-row {
+        &:nth-of-type(even) {
+            background: rgba(80, 80, 80, 0.149);
+        }
+    }
+    &__table-row-head {
+        padding: 3.2rem 0 2.8rem 1rem;
+        font-size: 1.6rem;
+        line-height: calc( 25/ 16);
+        vertical-align: middle;
+        @include pc {
+            padding-left: 1.95rem;
+            font-size: 1.7rem;
+            line-height: calc( 25/ 17);
+        }
+        &--first {
+            border-top: 0.05rem $font-color-primary solid;
+        }
+        &--bold {
+            padding: 2.9rem 0 2.4rem 0.95rem;
+            // ↑パーフェクトピクセルで微調整
+            font-weight: $font-weight-bold;
+            line-height: calc( 30/ 16);
+            @include pc {
+                padding-left: 1.95rem;
+                font-size: 1.7rem;
+                line-height: calc( 30/ 17);
+            }
+        }
+        &--second-line {
+            padding-block: 1.9rem 1.6rem;
+            @include pc {
+                padding: 3.2rem 0 2.8rem 1.95rem;
+            }
+        }
+    }
+    &__table-cell { 
+        border-left: 0.05rem $font-color-primary solid;
+        text-align: center;
+        vertical-align: middle;
+        font-size: 1.7rem;
+        line-height: calc( 25 / 17);
+        &--circle {
+            vertical-align: top;
+        }
+        &-inner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            row-gap: 0.8rem;
+            padding-block: 2.2rem 1.5rem;
+        }
+        &--bold {
+            font-weight: $font-weight-bold;
+            font-size: 2.2rem;
+            line-height: calc( 33 / 22);
+        }
+        &--recommend {
+            color: $font-color-attention;
+        }
+    }
+    &__table-circle {
+        display: block;
+        margin-inline: auto;
+        width: 1.5rem;
+        height: 1.5rem;
+        background: $font-color-primary;
+        border-radius: 50%;
+        &--recommend {
+            background: $font-color-attention;
+        }
+    }
+    &__table-line {
+        display: block;
+        margin: auto;
+        width: 3rem;
+        border-top: 0.1rem rgba(112, 112, 112, 1) solid;
+    }
+    &__scrollbar {
+        position: relative;
+        background: rgba(80, 80, 80, 0.149);
+        width: 100%;
+        height: 2.5rem;
+        &-thumb {
+            position: absolute;
+            top: 0;
+            left: 0;
+            background: rgba(80, 80, 80, 0.251);
+            width: 10rem;
+            height: 2.5rem;
+        }
+        @include pc {
+            display: none;
+        }
+    }
+    &__description {
+        margin-top: 1.7rem;
+        @include pc {
+            margin-top: 2.8rem;
+            font-size: 1.7rem;
+            line-height: calc( 25 / 17);
+        }
+    }
+}

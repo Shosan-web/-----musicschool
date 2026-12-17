@@ -1,0 +1,13 @@
+@use '../foundation/variable' as *;
+@use '../foundation/mixin' as *;
+
+.l-inner {
+    max-width: 500px;
+    width: 100%;
+    margin-inline: auto;
+    padding-inline: 2rem;
+    @include pc {
+        max-width: 940px;
+        padding-inline: 3rem;
+    }    
+}

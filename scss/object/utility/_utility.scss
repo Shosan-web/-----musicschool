@@ -1,0 +1,50 @@
+@use '../../foundation/variable' as *;
+@use '../../foundation/mixin' as *;
+
+/* PC、SPの非表示 */
+// .u-sp,
+// .u-pc {
+//   display: block;
+// }
+
+.u-pc {
+    @include sp {
+        display: none !important;
+    }        
+}
+
+.u-sp {
+    @include pc {
+        display: none !important;
+    }
+}
+
+// PCサイズ、SPサイズによる改行をコントロール
+.u-br--pc {
+    display: none;
+    @include pc {
+        display: block;
+    }
+}
+
+.u-br--sp {
+    display: none;
+    @include sp {
+        display: block;
+    }
+}
+
+.u-ib-span--pc {
+    display: none;
+    @include pc {
+        display: inline-block;
+    }
+}
+
+.u-ib-span--sp {
+    display: none;
+    @include sp {
+        display: inline-block;
+    }
+}
+

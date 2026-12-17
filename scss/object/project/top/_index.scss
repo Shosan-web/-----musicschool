@@ -1,0 +1,24 @@
+// project-topのエントリーポイント
+// FV
+@use './p-top-fv';
+
+// concept
+@use './p-top-concept';
+
+// feature
+@use './p-top-feature';
+
+// reason
+@use './p-top-reason';
+
+// voices
+@use './p-top-voices';
+
+// flow
+@use './p-top-flow';
+
+// faq
+@use './p-top-faq';
+
+// blog
+@use './p-top-blog';

@@ -1,0 +1,92 @@
+@use '../foundation/variable' as *;
+@use '../foundation/mixin' as *;
+
+.l-footer {
+    background: $font-color-attention;
+    padding-block: 4.4rem 5.067rem;
+    @include pc {
+        padding-bottom: 4.858rem;
+    }
+    &-nav__items {
+        display: flex;
+        justify-content: center;
+        column-gap: 3rem;
+    }
+    &-nav__item {
+        font-weight: $font-weight-bold;
+        font-size: 1.7rem;
+        line-height: calc( 33 / 17);
+        color: $font-color-secondary;
+        transition: opacity 0.4s;
+        &:hover {
+            @media (any-hover: hover) {
+                opacity: 0.7;
+            }
+        }
+    } 
+    &__logo {
+        margin-top: 1.874rem;
+        margin-inline: auto;
+        display: block;
+        width: 3.203rem;
+        @include pc {
+            margin-top: 2.174rem;
+            transition: opacity 0.4s;
+            &:hover {
+                @media (any-hover: hover) {
+                    opacity: 0.7;
+                }
+            }
+        }
+    }
+    &__copyright {
+        margin-top: 2.891rem;
+        @include pc {
+            margin-top: 2.3rem;
+        }
+    }
+    &-copyright__text {
+        text-align: center;
+        font-size: 1.5rem;
+        line-height: calc( 20 / 15);
+        color: $font-color-secondary;
+        @include pc {
+            line-height: calc( 33 / 15);
+        }
+    }
+    &__sns {
+        margin-top: 1.6rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        @include pc {
+            margin-top: -0.1rem;
+        }
+    }
+    &-sns__icon {
+        display: block;
+        @include pc {
+            transition: opacity 0.4s;
+            &:hover {
+                @media (any-hover: hover) {
+                    opacity: 0.7;
+                }
+            }
+        }
+        &--x {
+            width: 2.237rem;
+        }
+        &--facebook {
+            margin-left: 1.203rem;
+            width: 2.246rem;
+        }
+        &--youtube {
+            margin-left: 1.421rem;
+            width: 2.234rem;
+        }
+        &--instagram {
+            margin-left: 1.058rem;
+            width: 1.98rem;
+        }
+    }
+}

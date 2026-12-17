@@ -1,0 +1,17 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-top-faq {
+    padding-block: 2rem 3rem;
+    @include pc {
+        padding-block: 4rem 4.045rem;
+    }
+    &__accordion {
+        margin-top: 3.9rem;
+        @include pc {
+            // padding-top: 3.6rem;
+            margin-top: 3.3rem;
+            // ↑パーフェクトピクセルで微調整
+        }
+    }
+}

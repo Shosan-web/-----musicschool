@@ -1,0 +1,48 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-top-blog {
+    padding-block: 2rem 4.5rem;
+    @include pc {
+        padding-block: 3rem 4.6rem;
+    }
+    &__items {
+        margin-block: 3.9rem 3.7rem;
+        display: flex;
+        flex-direction: column;
+        row-gap: 4.1rem;
+        @include pc {
+            margin-top: 3rem;
+            // ↑パーフェクトピクセルで微調整
+            flex-direction: row;
+            row-gap: normal;
+            column-gap: 5rem;
+        }
+    }
+    &__item {
+        @include pc {
+            max-width: 26rem;
+        }
+    }
+    &__inner-link {
+        display: flex;
+        justify-content: center;
+        @include pc {
+            justify-content: flex-end;
+        }
+    }
+    &__link {
+        text-decoration: underline;
+        font-size: 1.8rem;
+        line-height: calc( 30 / 18 );
+        @include pc {
+            text-align: right;
+            transition: opacity 0.4s;
+            &:hover {
+                @media (any-hover: hover) {
+                    opacity: 0.7;
+                }
+            }
+        }
+    }
+}

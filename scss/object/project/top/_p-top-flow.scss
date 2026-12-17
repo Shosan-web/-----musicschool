@@ -1,0 +1,62 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-top-flow {
+    background: $font-color-secondary;
+    padding-block: 4.6rem 3.5rem;
+    @include pc {
+        padding-block: 3.4rem 5.056rem;
+    }
+    &__items {
+        margin-top: 3.6rem;
+        display: flex;
+        column-gap: 1.388rem;
+        @include pc {
+            margin-top: 5.3rem;
+            margin-left: 4.55rem;
+            // 左を基準に寄せていっていい？
+            column-gap: 4.388rem;
+        }
+    }
+    &__arrow {
+        margin-top: 0.7rem;
+        margin-left: 0.25rem;
+        flex: 0 0 3.162rem;
+        height: 67.892rem;
+        @include pc {
+            margin-top: 0.739rem;
+            margin-left: 0rem;
+            height: 42.416rem;
+        }
+    }
+    &__list {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        row-gap: 3.6rem;
+        @include pc {
+            row-gap: 5.8rem;
+        }
+    }
+    &__body {
+        @include pc {
+            display: flex;
+            column-gap: 3.8rem;
+        }
+    }
+    &__title {
+        color: $font-color-attention;
+        font-weight: $font-weight-bold;
+        font-size: 2.2rem;
+        line-height: calc( 33 / 22);
+        @include pc {
+            width: 15.4rem;
+        }
+    }
+    &__text {
+        margin-top: 0.9rem;
+        @include pc {
+            margin-top: 0;
+        }
+    }
+}

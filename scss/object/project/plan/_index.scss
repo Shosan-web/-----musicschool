@@ -1,0 +1,9 @@
+// project-planのエントリーポイント
+// 全体
+@use './p-plan';
+
+// 料金体系
+@use './p-plan-pricing';
+
+// プラン内容・月額料金
+@use './p-plan-prices';

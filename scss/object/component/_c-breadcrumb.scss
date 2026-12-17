@@ -1,0 +1,36 @@
+@use '../../foundation/variable' as *;
+@use '../../foundation/mixin' as *;
+
+.c-breadcrumb {
+    background: rgba(232, 232, 232, 1);
+    // height: 3.6rem;
+    padding-top: 0.3rem;
+    // padding-top: 1.5rem;
+    // ↑1.5は２行あるとき用
+    padding-inline: 2rem;
+    display: flex;
+    align-items: flex-end;
+    @include pc {
+        // height: 5rem;
+        padding-block: 1rem 0.7rem;
+        padding-left: 10.1rem;
+        // ↑右側の余白についてはテキストを入れて要検討
+        align-items: center;
+    }
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    &__item {
+        font-size: 1.6rem;
+        line-height: calc( 33 / 16);
+        // line-height: calc( 20 / 16);
+        // ↑calc( 20 / 16)は２行あるとき用
+        &:not(:last-of-type)::after {
+            content: '>';
+            margin-left: 1.5rem;
+            // ↑パーフェクトピクセルで微調整
+            margin-right: 2rem;
+        }
+    }
+}

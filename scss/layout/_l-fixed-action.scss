@@ -1,0 +1,52 @@
+@use '../foundation/variable' as *;
+@use '../foundation/mixin' as *;
+
+.l-fixed-action {
+    &__inner {
+        position: sticky;
+        bottom: 0;
+        display: flex;
+        flex-direction: column;
+        justify-self: center;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.4s, visibility 0.4s;
+        @include pc {
+            justify-self: flex-end;
+        }
+        &.active {
+                opacity: 1;
+                visibility: visible;
+            }
+        &-top-button {
+            display: flex;
+            justify-content: flex-end;
+            @include pc {
+                justify-content: center;
+            }
+        }
+    }
+    &__top-button,
+    &__contact-button {
+        position: relative;
+        z-index: 999;
+    }
+    &__top-button {
+        display: block;
+        width: 6.8rem;
+        transition: opacity 0.4s;
+        &:hover {
+            @media (any-hover: hover) {
+                opacity: 0.7;
+                cursor: pointer;
+            }
+        }
+    }
+    &__contact-button {
+        margin-top: 1.9rem;
+        @include pc {
+            margin-top: 3.1rem;
+        }
+    }
+}
+

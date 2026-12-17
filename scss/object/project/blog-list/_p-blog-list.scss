@@ -1,0 +1,112 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-blog-list {
+    padding-block: 4.6rem 5.6rem;
+    @include pc {
+        padding-block: 6.7rem 5.1rem;
+    }
+    &__items {
+        display: grid;
+        row-gap: 3.9rem;
+        margin-top: 3.9rem;
+        @include pc {
+            row-gap: 6.8rem;
+            margin-top: 3.6rem;
+        }
+    }
+    &__item {
+        // margin-top: 3.9rem;
+        @include pc {
+            // margin-top: 3.6rem;
+        }
+        // &:not(:first-of-type) {
+        //     margin-top: 3.9rem;
+        //     @include pc {
+        //         margin-top: 6.8rem;
+        //     }
+        // }
+    }
+    &__link {
+        @include pc {
+            display: flex;
+            column-gap: 5rem;
+        }
+    }
+    &__image {
+        @include pc {
+            margin-top: 0.2rem;
+            max-width: 26rem;
+            aspect-ratio: calc( 260 / 184);
+        }
+    }
+    &__text {
+        @include pc {
+            margin-top: initial;
+        }
+    }
+    &__date {
+        @include pc {
+            margin-top: 0.3rem;
+            text-align: left;
+        }
+    }
+    &__description {
+        flex: 1;
+    }
+    &__pages {
+        margin-top: 5.9rem;
+        @include pc {
+            margin-top: 7rem;
+        }
+    }
+    &__pages-list {
+        display: flex;
+        justify-content: center;
+        column-gap: 0.5rem;
+        @include pc {
+            column-gap: 1rem;
+        }
+    }
+    &__page {
+        display: grid;
+        place-content: center;
+        width: 4.4rem;
+        height: 4.4rem;
+        font-weight: $font-weight-bold;
+        font-size: 1.6rem;
+        line-height: calc( 28 / 16);
+        @include pc {
+            width: 5rem;
+            height: 5rem;
+            font-size: 1.8rem;
+            line-height: calc( 30 / 18);
+        }
+    }
+    &__page-button {
+        background: $font-color-primary;
+        color: $font-color-secondary;
+    }
+    &__page-button--other {
+        border: 1px $font-color-primary solid;
+        background-color: $font-color-secondary;
+        color: $font-color-primary;
+        transition: opacity 0.4s, background-color 0.4s, color 0.4s,;
+        &:hover {
+            @media (any-hover: hover) {
+                opacity: 0.7;
+                background-color: $font-color-primary;
+                color: $font-color-secondary;
+            }
+        }
+    }
+    &__page-ellipsis {
+        width: initial;
+        padding-inline: calc(((12 + 11 - 5 * 2)) / 2 * 0.1rem);
+        // ↑((デザインカンプ上の左の余白12px相当 + 右の余白11px相当 - column-gap 5px相当 * 左右分の2倍)) / 左右に分けるため2 * 0.1remへ単位変換
+        @include pc {
+            padding-inline: calc((( 20 + 21 - 10 * 2 )) / 2 * 0.1rem);
+            // ↑((デザインカンプ上の左の余白12px相当 + 右の余白11px相当 - column-gap 10px相当 * 左右分の2倍)) / 左右に分けるため2 * 0.1remへ単位変換
+        }
+    }
+}

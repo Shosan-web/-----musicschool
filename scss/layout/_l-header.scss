@@ -1,0 +1,125 @@
+@use '../foundation/variable' as *;
+@use '../foundation/mixin' as *;
+
+.l-header {
+    background: $font-color-secondary;
+    height: 5rem;
+    padding-left: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    @include pc {
+        height: 8rem;
+        padding-inline: 10rem;
+    }
+    // ヘッダーロゴ
+    &__logo-title {
+        display: flex;
+        align-items: center;
+        height: 5rem;
+        column-gap: 0.632rem;
+        transition: opacity 0.4s;
+        &:hover {
+            @media (any-hover: hover) {
+                opacity: 0.7;
+            }
+        }
+        @include pc {
+            height: 8rem;
+            column-gap: 0.997rem;
+        }
+    }
+    &__logo-text {
+        font-size: 1.3rem;
+        line-height: calc( 14 / 13);
+        font-weight: $font-weight-bold;
+        @include pc {   
+            font-size: 1.5rem;
+            line-height: calc( 23 / 15);
+        }
+    }
+    &__logo-large-font {
+        @include pc {
+            font-size: 2rem;
+            line-height: calc( 23 / 20);
+        }
+    }
+    // ヘッダーナビ
+    &__nav {
+        display: block;
+        width: 30rem;
+        position: fixed;
+        top: 5rem;
+        right: 0;
+        z-index: 999;
+        background: $font-color-attention;
+        transform: translateX(120%);
+        &.is-active {
+            transform: translateX(0%);
+        }
+        &.is-transition {
+            transition: transform 0.4s;
+        }
+        @include pc {
+            width: initial;
+            position: static;
+            transform: none;
+            display: flex;
+            align-items: center;
+            background: $background-color-primary;
+        }
+    }
+    &__list {
+        display: flex;
+        flex-direction: column;
+        @include pc {
+            background: $background-color-primary;
+            flex-direction: row;
+            column-gap: 3.3rem;
+        }
+    }
+    &__link {
+        width: 100%;
+        height: 5.8rem;
+        display: flex;
+        align-items: center;
+        padding-left: 2rem;
+        color: $font-color-secondary;
+        font-size: 1.8rem;
+        line-height: calc( 33 / 18);
+        font-weight: $font-weight-bold;
+        @include pc {
+            height: 8rem;
+            padding-left: initial;
+            color: $font-color-primary;
+            font-size: 1.7rem;
+            line-height: calc( 33 / 17);
+            transition: opacity 0.4s;
+            position: relative;
+            &::before {
+                content: '';
+                width: 100%;
+                height: 0.2rem;
+                background: $font-color-attention;
+                position: absolute;
+                left: 0;
+                bottom: calc( 3.3rem * 0.1 + 2.15rem);
+                transform: scaleX(0);
+                transition: all 0.4s;
+                transform-origin: left center;
+            }
+            &:hover {
+                @include hover {
+                    opacity: 0.7;
+                    &::before {
+                        transform: scaleX(1);
+                    } 
+                }
+            }
+        }
+    }
+    // お問い合わせボタン
+    &__button {
+        margin-left: 3.3rem;
+    }
+}

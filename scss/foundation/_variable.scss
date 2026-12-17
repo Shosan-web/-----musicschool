@@ -1,0 +1,24 @@
+// 変数
+// フォント
+$font-serif: "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+$font-weight-medium: 500;
+$font-weight-bold: 700;
+$font-color-primary: #000000;
+$font-color-secondary: #FFFFFF;
+$font-color-attention: #CB0000;
+
+// 背景色
+$background-color-primary: #FFFFFF;
+$background-color-secondary: #CB0000;
+$background-color-tertiary: rgba(203, 0, 0, 0.102);
+
+// vw関数(PCサイズのinner + paddingの幅：940px)
+@function vw($pixelSize, $baseWidth: 375) {
+    @return calc($pixelSize / $baseWidth * 100vw)
+};
+
+
+// vwM関数
+@function vwM($pixelSize, $baseWidth: 375) {
+    @return min(vw($pixelSize), $pixelSize * 1px)
+};

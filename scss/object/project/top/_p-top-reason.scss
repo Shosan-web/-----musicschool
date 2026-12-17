@@ -1,0 +1,72 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-top-reason {
+    background: $font-color-secondary;
+    padding-block: 4.9rem 3.9rem;
+    @include pc {
+        padding-block: 6.4rem 9rem;
+    }
+    &__items {
+        margin-top: 3.6rem;
+        @include pc {
+            margin-top: 2.8rem;
+        }
+    }
+    &__item {
+        &:not(:last-of-type) {
+            margin-bottom: 3.9rem;
+            @include pc {
+                margin-bottom: 5rem;
+            }
+        }
+        // ↓一番上の項目だけ7pxの余白がついていた
+        &:first-of-type {
+            .p-top-reason-card__title {
+                @include pc {
+                    margin-top: 0.7rem;
+                }
+            }
+        }
+    }
+    &__card {
+        @include pc {
+            display: flex;
+        }
+    }
+    &-card__image {
+        @include pc {
+            aspect-ratio: calc( 350 / 247);
+            max-width: 35rem;
+        }
+    }
+    &-card__body {
+        margin-top: 3rem;
+        @include pc {
+            margin-top: initial;
+            flex: 1;
+        }
+    }
+    &-card__title {
+        padding-bottom: 0.8rem;
+        border-bottom: 0.2rem solid $font-color-attention;
+        font-weight: $font-weight-bold;
+        font-size: 2rem;
+        line-height: calc( 30 / 20);
+        @include pc {
+            padding-bottom: 1rem;
+            padding-left: 5rem;
+            font-size: 2.2rem;
+            line-height: calc( 33 / 22);
+        }
+    }
+    &-card__text {
+        padding-top: 1.7rem;
+        @include pc {
+            padding-top: 3.7rem;
+            padding-left: 5rem;
+            font-size: 1.8rem;
+            line-height: calc( 33 / 18);
+        }
+    }
+}

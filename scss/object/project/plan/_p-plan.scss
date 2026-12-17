@@ -1,0 +1,9 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-plan {
+    padding-block: 4.5rem 3.9rem;
+    @include pc {
+        padding-block: 6.7rem 6.4rem;
+    }
+}

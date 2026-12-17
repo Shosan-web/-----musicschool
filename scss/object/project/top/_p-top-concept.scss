@@ -1,0 +1,114 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-top-concept {
+    background: $font-color-secondary;
+    padding-block: 4.6rem 3.385rem;
+    @include pc {
+        padding-block: 6.6rem 5.63rem;
+    }
+    .l-inner {
+        @include pc {
+            max-width: initial;
+        }
+    }
+    &__heading {
+        font-size: 2.5rem;
+        line-height: calc( 40 / 25);
+        color: $font-color-attention;
+        @include pc {
+            font-size: 3.5rem;
+            line-height: calc( 50 / 35);
+        }
+    }
+    &__text {
+        margin-top: 0.7rem;
+        font-size: 1.8rem;
+        line-height: calc( 30 / 18);
+        @include pc {
+            margin-top: 1.7rem;
+            text-align: center;
+        }
+    }
+    &__semi-circle {
+        margin-top: 2rem;
+        aspect-ratio: calc( 335.2 / 37.09);
+        @include pc {
+            margin-top: 3.4rem;
+            aspect-ratio: calc( 858.15 / 56.48);
+            width: 85.815rem;
+            margin-inline: auto;
+        }
+    }
+    &__list {
+        margin-top: 1.069rem;
+        margin-right: calc( ( 17.35rem - 17.098rem) * 2 );
+        display: flex;
+        justify-content: center;
+        column-gap: 2.498rem;
+        @include pc {
+            margin-top: initial;
+            margin-right: calc( ( 52.45rem - 52.388rem) * 2 );
+            column-gap: 2.388rem;
+        }
+    }
+    &__items {
+        display: flex;
+        flex-direction: column;
+        &-arrow {
+            height: 20.022rem;
+            @include pc {
+                height: 19.588rem;
+            }
+        }
+    }
+    &__item {
+        &-english {
+            text-align: end;
+            font-weight: $font-weight-bold;
+            font-size: 2rem;
+            line-height: calc( 50 / 20);
+            color: $font-color-attention;
+            @include pc {
+                font-size: 2.5rem;
+                line-height: calc( 50 / 25);
+            }
+        }
+        &-japanese {
+            font-size: 2rem;
+            line-height: calc( 50 / 20);
+            @include pc {
+                width: 13.511rem;
+                font-size: 2.3rem;
+                line-height: calc( 50 / 23);
+            }
+        }
+        &-first {
+            margin-top: 2.822rem;
+            @include pc {
+                margin-top: 2.388rem;
+            }
+        }
+        &-second {
+            margin-top: 1.7rem;
+        }
+        &-third {
+            margin-top: 2rem;
+        }
+        &--ef-margin-right {
+            margin-right: calc( 2.45rem - 2.498rem );
+            @include pc {
+                margin-right: calc( 2.367rem - 2.388rem );
+            }
+        }
+        &--es-margin-right {
+            margin-right: calc( 2.38rem - 2.498rem );
+            @include pc {
+                margin-right: calc( 2.437rem - 2.388rem );
+            }
+        }
+        &--et-margin-right {
+            margin-right: calc( 2.428rem - 2.388rem );
+        }
+    }
+}

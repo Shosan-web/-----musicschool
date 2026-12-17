@@ -1,0 +1,26 @@
+
+// リセットSCSSの読み込み
+@use '../scss/foundation/reset';
+
+// baseの読み込み
+@use '../scss/foundation/base';
+
+// layoutの読み込み
+@use '../scss/layout';
+
+// object
+// componentの読み込み
+@use '../scss/object/component';
+
+// projectの読み込み
+// top
+@use '../scss/object/project/top';
+
+// plan
+@use '../scss/object/project/plan';
+
+// blog-list
+@use '../scss/object/project/blog-list';
+
+// utilityの読み込み
+@use '../scss/object/utility/utility';

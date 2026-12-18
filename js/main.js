@@ -32,14 +32,18 @@ $(function() {
     
     // アコーディオンメニュー
     $('.c-accordion__title').on('click', function(){
-        $(this).closest('.c-accordion__item')
+        const item = $(this).closest('.c-accordion__item')
+
+        // $(this).closest('.c-accordion__item')
+        item
             .find('.c-accordion__arrow')
             .toggleClass('is-active');
 
-        $(this).closest('.c-accordion__item')
-        .children('.c-accordion__answer')
-        .stop()
-        .slideToggle(400);
+        // $(this).closest('.c-accordion__item')
+        item
+            .children('.c-accordion__answer')
+            .stop()
+            .slideToggle(400);
     });
 
     /* スクロールボタン(topへ戻る) */

@@ -15,18 +15,6 @@
             margin-top: 3.6rem;
         }
     }
-    &__item {
-        // margin-top: 3.9rem;
-        @include pc {
-            // margin-top: 3.6rem;
-        }
-        // &:not(:first-of-type) {
-        //     margin-top: 3.9rem;
-        //     @include pc {
-        //         margin-top: 6.8rem;
-        //     }
-        // }
-    }
     &__link {
         @include pc {
             display: flex;

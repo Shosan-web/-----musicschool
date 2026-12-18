@@ -1,7 +1,7 @@
 @use '../../../foundation/variable' as *;
 @use '../../../foundation/mixin' as *;
 
-.p-blog-details {
+.p-blog-detail {
     padding-block: 5rem;
     @include pc {
         padding-block: 7rem 2.8rem;

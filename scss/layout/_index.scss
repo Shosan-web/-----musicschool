@@ -1,6 +1,7 @@
 // layoutのエントリーポイント
 @use './l-inner';
 @use './l-header';
+@use './l-content';
 @use './l-side-bar';
 @use './l-footer';
 @use './_l-fixed-action';

@@ -1,0 +1,115 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-blog-detail-side-bar {
+    margin-top: 3.014rem;
+    display: flex;
+    flex-direction: column;
+    row-gap: 2.9rem;
+    // ↑パーフェクトピクセルで微調整
+    @include pc {
+        margin-top: 0;
+        // width: 25rem;
+    }
+    &__mail-magazine {
+    }
+    &__title {
+        background: $font-color-primary;
+        height: 5rem;
+        display: grid;
+        place-content: center;
+        color: $font-color-secondary;
+        font-weight: $font-weight-bold;
+        font-size: 1.8rem;
+        line-height: calc( 33 / 18);
+    }
+    &__banner {
+        border: 0.05rem solid $font-color-primary;
+        padding: 2rem;
+    }
+    &__banner-body {
+        background: rgba(232, 232, 232, 1);
+        aspect-ratio: calc( 295 / 228);
+        display: grid;
+        place-content: center;
+        color: $font-color-primary;
+        font-weight: $font-weight-bold;
+        font-size: 1.8rem;
+        line-height: calc( 33 / 18);
+    }
+    &__blog-search-form {
+        border: 0.05rem solid $font-color-primary;
+        padding: 2rem;
+    }
+    &__blog-search-label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+    &__blog-search-controls {
+        display: flex;
+    }
+    &__blog-search-input {
+        background: rgba(232, 232, 232, 1);
+        flex: 1;
+        height: 5.4rem;
+        padding-block: 1rem;
+        padding-left: 1rem;
+        font-size: 1.7rem;
+        line-height: calc( 28 / 17);
+    }
+    &__blog-search-button {
+        background: $font-color-primary;
+        display: grid;
+        place-content: center;
+        width: 5.4rem;
+        height: 5.4rem;
+    }
+    &__blog-search-button-icon {
+        width: 2.623rem;
+    }
+    &__recommend-items {
+        margin-top: 2.061rem;
+        display: flex;
+        flex-direction: column;
+        row-gap: 2.093rem;
+    }
+    &__recommend-item {
+        display: flex;
+        column-gap: 2rem;
+    }
+    &__recommend-image {
+        background: rgba(80, 80, 80, 0.102);
+        width: 16rem;
+        height: 11rem;
+    }
+    &__recommend-caption {
+        flex: 1;
+        margin-top: 0.854rem;
+        font-size: 1.7rem;
+        line-height: calc( 28 / 17);
+    }
+    &__category-line {
+        border-bottom: 0.05rem solid $font-color-primary;
+    }
+    &__category-item {
+        display: block;
+        padding-block: 1.2rem 0.6rem;
+        // ↑パーフェクトピクセルで微調整
+        font-size: 1.7rem;
+        line-height: calc( 28 / 17);
+        transition: opacity 0.4s;
+        &:hover {
+            @include hover {
+                cursor: pointer;
+                opacity: 0.7;
+            }
+        }
+    }
+}

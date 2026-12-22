@@ -5,13 +5,14 @@
     background: rgba(232, 232, 232, 1);
     // height: 3.6rem;
     padding-top: 0.3rem;
-    // padding-top: 1.5rem;
-    // ↑1.5は２行あるとき用
     padding-inline: 2rem;
     display: flex;
     align-items: flex-end;
+    &--double-line {
+        padding-top: 1.5rem;
+        //２行あるとき用
+    }
     @include pc {
-        // height: 5rem;
         padding-block: 1rem 0.7rem;
         padding-left: 10.1rem;
         // ↑右側の余白についてはテキストを入れて要検討
@@ -24,8 +25,14 @@
     &__item {
         font-size: 1.6rem;
         line-height: calc( 33 / 16);
-        // line-height: calc( 20 / 16);
-        // ↑calc( 20 / 16)は２行あるとき用
+        &--double-line {
+            // line-height: calc( 20 / 16);
+            margin-top: -1rem;
+            // ↑２行あるとき用
+            @include pc {
+                margin-top: 0;
+            }
+        }
         &:not(:last-of-type)::after {
             content: '>';
             margin-left: 1.5rem;

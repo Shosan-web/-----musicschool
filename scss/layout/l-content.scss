@@ -1,0 +1,18 @@
+@use '../foundation/variable' as *;
+@use '../foundation/mixin' as *;
+
+// メインコンテンツとサイドバー
+.l-content {
+    display: flex;
+    flex-direction: column;
+    @include pc {
+        flex-direction: row;
+        align-items: flex-start;
+        column-gap: 3.1rem;
+    }
+    &__main {
+        @include pc {
+            max-width: 60rem;
+        }
+    }
+}

@@ -1,0 +1,9 @@
+@use '../foundation/variable' as *;
+@use '../foundation/mixin' as *;
+
+.l-side-bar {
+    width: 100%;
+    @include pc {
+        flex: 1;
+    }
+}

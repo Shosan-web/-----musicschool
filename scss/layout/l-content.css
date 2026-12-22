@@ -1,0 +1,18 @@
+.l-content {
+  display: flex;
+  flex-direction: column;
+}
+@media (min-width: 768px) {
+  .l-content {
+    flex-direction: row;
+    align-items: flex-start;
+    -moz-column-gap: 3.1rem;
+         column-gap: 3.1rem;
+  }
+}
+@media (min-width: 768px) {
+  .l-content__main {
+    mwidth: 60rem;
+  }
+}
+/*# sourceMappingURL=l-content.css.map */

@@ -1,0 +1,19 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-contact-send {
+    padding-block: 4.7rem 5rem;
+    @include pc {
+        padding-block: 6.7rem 9rem;
+    }
+    &__text {
+        @include pc {
+            text-align: center;
+        }
+    }
+    &__button-area {
+        margin-top: 3.9rem;
+        display: grid;
+        place-content: center;
+    }
+}

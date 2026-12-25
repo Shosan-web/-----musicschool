@@ -2415,6 +2415,49 @@ img {
   }
 }
 
+.p-contact-send {
+  padding-block: 4.7rem 5rem;
+}
+@media (min-width: 768px) {
+  .p-contact-send {
+    padding-block: 6.7rem 9rem;
+  }
+}
+@media (min-width: 768px) {
+  .p-contact-send__text {
+    text-align: center;
+  }
+}
+.p-contact-send__button-area {
+  margin-top: 3.9rem;
+  display: grid;
+  place-content: center;
+}
+
+.p-not-found {
+  padding-block: 4.286rem 5rem;
+}
+@media (min-width: 768px) {
+  .p-not-found {
+    padding-block: 6.8rem 9rem;
+  }
+}
+@media (min-width: 768px) {
+  .p-not-found__text {
+    text-align: center;
+  }
+}
+.p-not-found__button-area {
+  margin-top: 0.9rem;
+  display: grid;
+  place-content: center;
+}
+@media (min-width: 768px) {
+  .p-not-found__button-area {
+    margin-top: 4rem;
+  }
+}
+
 /* PC、SPの非表示 */
 @media (max-width: 767px) {
   .u-pc {

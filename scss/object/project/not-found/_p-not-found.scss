@@ -1,0 +1,22 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-not-found {
+    padding-block: 4.286rem 5rem;
+    @include pc {
+        padding-block: 6.8rem 9rem;
+    }
+    &__text {
+        @include pc {
+            text-align: center;
+        }
+    }
+    &__button-area {
+        margin-top: 0.9rem;
+        display: grid;
+        place-content: center;
+        @include pc {
+            margin-top: 4rem;
+        }
+    }
+}

@@ -57,7 +57,7 @@
 
             <!-- ヘッダーナビ -->
             <nav class="l-header__nav" id="header-navigation">
-                <ul class="l-header__list">
+                <ol class="l-header__list">
                     <li>
                         <a class="l-header__link" href="./plan.html">
                             料金
@@ -73,7 +73,7 @@
                             卒業実績
                         </a>
                     </li>
-                </ul>
+                </ol>
                 <div class="u-pc">
                     <a class="c-button c-button--small l-header__button" href="./contact.html">
                         お問い合わせ
@@ -115,7 +115,7 @@
                 <div class="l-inner">
                     <!-- メインコンテンツとサイドバー -->
                     <div class="l-content">
-                        <div class="l-content-main">
+                        <div class="l-content__main">
                             <section class="p-blog-detail__heading">
                                 <div class="c-card__thumbnail">
                                     <div class="p-blog-detail__card-image">
@@ -130,16 +130,16 @@
                                 </div>
         
                                 <div class="p-blog-detail__description">
-                                    <!-- ↓こういうのって変にc-cardと合わせる必要はない？ -->
+                                    <!-- ↓3がSPサイズは半角、PCサイズは全角で、どっちに合わせればいい？ -->
                                     <h3 class="p-blog-detail__card-text c-card__text">
-                                        アルペジオが劇的に向上する3つの習慣
+                                        アルペジオが劇的に向上する３つの習慣
                                     </h3>
                                     <time class="p-blog-detail__card-date c-card__date" datetime="2026-12-04">
                                         0000.00.00
                                     </time>
         
                                     <ul class="p-blog-detail__share">
-                                        <li class="p-blog-detail__share-icon">
+                                        <li class="p-blog-detail__share-facebook">
                                             <!-- ↓要リンクの設定 -->
                                             <a href="#">
                                                 <picture>
@@ -148,7 +148,7 @@
                                                 </picture>
                                             </a>
                                         </li>
-                                        <li>
+                                        <li class="p-blog-detail__share-x">
                                             <!-- ↓要リンクの設定 -->
                                             <a href="#">
                                                 <picture>
@@ -157,7 +157,7 @@
                                                 </picture>
                                             </a>
                                         </li>
-                                        <li>
+                                        <li class="p-blog-detail__share-hatena">
                                             <!-- ↓要リンクの設定 -->
                                             <a href="#">
                                                 <picture>
@@ -166,7 +166,7 @@
                                                 </picture>
                                             </a>
                                         </li>
-                                        <li>
+                                        <li class="p-blog-detail__share-line">
                                             <!-- ↓要リンクの設定 -->
                                             <a href="#">
                                                 <picture>
@@ -175,7 +175,7 @@
                                                 </picture>
                                             </a>
                                         </li>
-                                        <li>
+                                        <li class="p-blog-detail__share-pocket">
                                             <!-- ↓要リンクの設定 -->
                                             <a href="#">
                                                 <picture>
@@ -192,17 +192,17 @@
                             <div class="p-blog-detail__body">
                                 <!-- 導入文 -->
                                 <p class="p-blog-detail__intro c-card__description">
-                                    本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。
+                                    <span>本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。</span><span class="u-sp">本文が入ります。</span>
                                 </p>
         
                                 <!-- H2のセクション -->
                                 <section class="p-blog-detail__section">
-                                    <h2 class="p-blog-detail__heading">
+                                    <h2 class="p-blog-detail__section-heading">
                                         H2見出しが入ります。H2見出しが入ります。
                                     </h2>
         
                                     <p class="p-blog-detail__text">
-                                        本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。
+                                        <span>本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。本文が入ります。</span><span class="u-sp">本文が入ります。本文が入ります。</span>
                                     </p>
         
                                     <div class="p-blog-detail__section-image">
@@ -302,7 +302,7 @@
             
                                                 <div class="p-blog-detail__related-description">
                                                     <h3 class="p-blog-detail__related-text">
-                                                        タイトルが入ります。タイトル
+                                                        <span>タイトルが入ります。タイトル</span><span class="u-pc">が入ります。タイトルが入ります。</span>
                                                     </h3>
                                                     <time class="p-blog-detail__related-date" datetime="2026-12-04">
                                                         0000.00.00
@@ -327,7 +327,7 @@
             
                                                 <div class="p-blog-detail__related-description">
                                                     <h3 class="p-blog-detail__related-text">
-                                                        タイトルが入ります。タイトル
+                                                        <span>タイトルが入ります。タイトル</span><span class="u-pc">が入ります。タイトルが入ります。</span>
                                                     </h3>
                                                     <time class="p-blog-detail__related-date" datetime="2026-12-04">
                                                         0000.00.00
@@ -352,7 +352,7 @@
             
                                                 <div class="p-blog-detail__related-description">
                                                     <h3 class="p-blog-detail__related-text">
-                                                        タイトルが入ります。タイトル
+                                                        <span>タイトルが入ります。タイトル</span><span class="u-pc">が入ります。タイトルが入ります。</span>
                                                     </h3>
                                                     <time class="p-blog-detail__related-date" datetime="2026-12-04">
                                                         0000.00.00
@@ -366,6 +366,7 @@
                             </div>
                         </div>
 
+                        <!-- 枠に高さ(height)を指定していたら要修正！！ -->
                         <aside class="l-side-bar p-blog-detail-side-bar">
                             <section class="p-blog-detail-side-bar__mail-magazine">
                                 <h2 class="p-blog-detail-side-bar__title">
@@ -460,27 +461,25 @@
                             </div>
                         </aside>
                     </div>
-                    
                 </div>
             </div>
-
-
+            
             <!-- 固定表示エリア -->
             <!-- pxを用いて可変しないようにした方がいい？レイアウト重視？ -->
             <div class="l-fixed-action__inner">
                 <!-- スクロールボタン -->
-                <div class="l-fixed-action__inner-top-button">
+                <div class="l-fixed-action__top-button-area">
                     <a href="#" class="l-fixed-action__top-button">
                         <img src="./images/top-fixed-action/arrow-top.svg" alt="スクロールボタン">
                     </a>
                 </div>
                 
                 <!-- お問い合わせボタン -->
-                <a href="#" class="l-fixed-action__contact-button c-button c-button--x-large">
+                <a href="#" class="l-fixed-action__contact-button c-button c-button--xx-large">
                     お問い合わせ
                 </a>
             </div>
-
+            
         </main>
     
         <!-- footer -->
@@ -535,6 +534,7 @@
         </footer>
     </div>
     
+    <!-- スライド用は消してもよくない？ -->
     <!-- jQuery -->
     <!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script> -->
     <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>

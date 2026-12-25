@@ -9,9 +9,7 @@
     // ↑パーフェクトピクセルで微調整
     @include pc {
         margin-top: 0;
-        // width: 25rem;
-    }
-    &__mail-magazine {
+        width: 25rem;
     }
     &__title {
         background: $font-color-primary;
@@ -26,6 +24,9 @@
     &__banner {
         border: 0.05rem solid $font-color-primary;
         padding: 2rem;
+        @include pc {
+            padding: 1.5rem;
+        }
     }
     &__banner-body {
         background: rgba(232, 232, 232, 1);
@@ -40,6 +41,9 @@
     &__blog-search-form {
         border: 0.05rem solid $font-color-primary;
         padding: 2rem;
+        @include pc {
+            padding: 1.5rem 1.5rem 1.6rem;
+        }
     }
     &__blog-search-label {
         position: absolute;
@@ -54,11 +58,16 @@
     }
     &__blog-search-controls {
         display: flex;
+        height: 5.4rem;
+        @include pc {
+            // width: 22rem;
+            height: 4rem;
+        }
     }
     &__blog-search-input {
         background: rgba(232, 232, 232, 1);
         flex: 1;
-        height: 5.4rem;
+        min-width: 0;
         padding-block: 1rem;
         padding-left: 1rem;
         font-size: 1.7rem;
@@ -68,32 +77,53 @@
         background: $font-color-primary;
         display: grid;
         place-content: center;
-        width: 5.4rem;
-        height: 5.4rem;
+        flex: 0 0 5.4rem;
+        @include pc {
+            flex-basis: 4rem;
+        }
     }
     &__blog-search-button-icon {
         width: 2.623rem;
+        @include pc {
+            width: 1.98rem;
+        }
     }
     &__recommend-items {
         margin-top: 2.061rem;
         display: flex;
         flex-direction: column;
         row-gap: 2.093rem;
+        @include pc {
+            margin-top: 1.4rem;
+            row-gap: 1.5rem;
+        }
     }
     &__recommend-item {
         display: flex;
         column-gap: 2rem;
+        @include pc {
+            column-gap: 1.7rem;
+            // ↑パーフェクトピクセルで微調整
+        }
     }
     &__recommend-image {
         background: rgba(80, 80, 80, 0.102);
         width: 16rem;
         height: 11rem;
+        @include pc {
+            margin-top: 0.1rem;
+            width: 9.5rem;
+            height: 7.5rem;
+        }
     }
     &__recommend-caption {
         flex: 1;
         margin-top: 0.854rem;
         font-size: 1.7rem;
         line-height: calc( 28 / 17);
+        @include pc {
+            margin-top: 0;
+        }
     }
     &__category-line {
         border-bottom: 0.05rem solid $font-color-primary;

@@ -1,0 +1,39 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-contact-form {
+    padding-block: 4.7rem 2.2rem;
+    @include pc {
+        padding-block: 6.8rem 0.2rem;
+    }
+    &__description {
+        @include pc {
+            text-align: center;
+        }
+    }
+    &__section {
+        margin-top: 3.2rem;
+        @include pc {
+            margin-top: 6.5rem;
+        }
+    }
+    &__fields {
+        display: flex;
+        flex-direction: column;
+        row-gap: 1.3rem;
+        @include pc {
+            row-gap: 3rem;
+        }
+    }
+    &__fa-inner {
+        @include pc {
+            padding-right: 10rem;
+        }
+    }
+    &__top-button-area {
+        margin-right: 1rem;
+        @include pc {
+            margin-right: 0;
+        }
+    }
+}

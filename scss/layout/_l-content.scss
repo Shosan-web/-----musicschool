@@ -11,8 +11,8 @@
         column-gap: 3.1rem;
     }
     &__main {
-        @include pc {
-            max-width: 60rem;
-        }
+        // @include pc {
+        //     width: 60rem;
+        // }
     }
 }

@@ -9,7 +9,7 @@
     &__card-image {
         width: 100%;
     }
-    &__card__text {
+    &__card-text {
         @include pc {
             margin-top: 4.6rem;
             font-size: 2.5rem;
@@ -19,6 +19,7 @@
     &__card-date {
         margin-top: 0.6rem;
         text-align: left;
+        font-weight: $font-weight-medium;
         font-size: 1.7rem;
         line-height: calc( 30 / 17);
         @include pc {
@@ -29,6 +30,31 @@
         margin-top: 2.1rem;
         display: flex;
         column-gap: 0.3rem;
+    }
+    &__share-facebook {
+        @include pc {
+            width: 10.5rem;
+        }
+    }
+    &__share-x {
+        @include pc {
+            width: 8.8rem;
+        }
+    }
+    &__share-hatena {
+        @include pc {
+            width: 9.3rem;
+        }
+    }
+    &__share-line {
+        @include pc {
+            width: 8.1rem;
+        }
+    }
+    &__share-pocket {
+        @include pc {
+            width: 9.1rem;
+        }
     }
     &__body {
         margin-top: 2.7rem;
@@ -42,16 +68,27 @@
             margin-top: 3.6rem;
         }
     }
-    &__heading {
+    &__section-heading {
         font-weight: $font-weight-bold;
         font-size: 2rem;
         line-height: calc( 30 /20);
+        @include pc {
+            line-height: calc( 40 /20);
+        }
     }
     &__text {
         margin-top: 1.7rem;
+        @include pc {
+            margin-top: 1.5rem;
+        }
     }
     &__section-image {
         margin-top: 3.9rem;
+        width: 100%;
+        @include pc {
+            margin-top: 1.7rem;
+            width: 33.5rem;
+        }
     }
     &__list {
         margin-top: 2.7rem;
@@ -75,6 +112,9 @@
             background: $font-color-primary;
             width: 0.3rem;
             height: 5rem;
+            @include pc {
+                height: 2rem;
+            }
         }
     }
     &__blockquote {
@@ -84,6 +124,10 @@
         display: flex;
         align-items: flex-start;
         column-gap: 1.748rem;
+        @include pc {
+            column-gap: 0.996rem;
+            padding-inline: 3rem;
+        }
     }
     &__blockquote-icon {
         margin-top: 0.486rem;
@@ -102,43 +146,55 @@
     }
     &__post-nav {
         margin-top: 4.5rem;
+        @include pc {
+            margin-top: 5.4rem;
+        }
     }
     &__post-nav-list {
         display: flex;
         column-gap: 2.2rem;
-    }
-    &__post-nav-item {
-    }
-    &__post-nav-link {
+        @include pc {
+            column-gap: 7.9rem;
+        }
     }
     &__post-nav-label {
-        display: block;
         background: $font-color-primary;
-        width: 15.6rem;
+        width: 100%;
         height: 3.7rem;
         color: $font-color-secondary;
         font-weight: $font-weight-medium;
         font-size: 1.7rem;
         line-height: calc( 30 / 17);
-        display: grid;
-        place-content: center;
+        display: flex;
+        align-self: center;
         padding-top: 0.4rem;
+        @include pc {
+            width: 100%;
+        }
         &--prev {
-            padding-right: 2.3rem;
-            // (↑ボタン全体の幅156px相当 - テキストの幅90px相当 - 左の余白20px相当) / 左右の移動分2分割
+            justify-content: flex-start;
+            padding-left: 2rem;
         }
         &--next {
-            padding-left: 2.4rem;
-            // (↑ボタン全体の幅156px相当 - テキストの幅90px相当 - 右の余白18px相当) / 左右の移動分2分割
+            justify-content: flex-end;
+            padding-right: 1.8rem;
         }
     }
     &__post-nav-content {
         margin-top: 1.5rem;
+        @include pc {
+            display: flex;
+            column-gap: 1.6rem;
+        }
     }
     &__post-nav-image {
+        margin-top: 0.1rem;
+        width: 9.8rem;
+        height: 6.8rem;
     }
     &__post-nav-title {
         display: block;
+        flex: 1;
         font-weight: $font-weight-bold;
         font-size: 1.6rem;
         line-height: calc( 25 / 16);
@@ -146,30 +202,49 @@
     &__related {
         margin-top: 6.2rem;
         // ↑パーフェクトピクセルで微調整
+        @include pc {
+            margin-top: 9.5rem;
+            // ↑パーフェクトピクセルで微調整
+        }
     }
     &__related-title {
         background: $font-color-primary;
         width: 100%;
         height: 5rem;
-        display: grid;
-        place-content: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
         color: $font-color-secondary;
         font-weight: $font-weight-bold;
         font-size: 1.8rem;
         line-height: calc( 33 /18);
+        @include pc {
+            justify-content: flex-start;
+            padding-left: 3rem;
+        }
     }
     &__related-list {
         margin-top: 2.046rem;   
         display: flex;
         flex-direction: column;
         row-gap: 2.0695rem;
+        @include pc {
+            margin-top: 3rem;
+            row-gap: 3rem;
+        }
     }
     &__related-link {
         display: flex;
         column-gap: 2rem;
+        @include pc {
+            column-gap: 3rem;
+        }
     }
     &__related-image {
         width: 16rem;
+        @include pc {
+            width: 20rem;
+        }
     }
     &__related-category {
         width: 8rem;
@@ -182,11 +257,20 @@
         font-weight: $font-weight-bold;
         font-size: 1.7rem;
         line-height: calc( 28 / 17);
+        @include pc {
+            margin-top: 0;
+            font-size: 2rem;
+            line-height: calc( 25 / 20);
+        }
     }
     &__related-date {
         display: block;
         margin-top: 0.393rem;
         font-size: 1.7rem;
         line-height: calc( 30 / 17);
+        @include pc {
+            margin-top: 1.3rem;
+            margin-left: 0.4rem;
+        }
     }
 }

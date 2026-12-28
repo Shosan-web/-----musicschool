@@ -1,0 +1,26 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-result-list {
+    padding-block: 4.6rem 5.6rem;
+    @include pc {
+        padding-block: 6.7rem 5.1rem;
+    }
+    &__items {
+        margin-top: 3.9rem;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 3.9rem;
+        @include pc {
+            margin-top: 3.6rem;
+            grid-template-columns: 1fr 1fr;
+            gap: 6.3rem 10.6rem;
+            // ↑パーフェクトピクセルで微調整
+        }
+    }
+    &__category {
+        @include pc {
+            width: 10rem;
+        }
+    }
+}

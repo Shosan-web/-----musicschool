@@ -34,5 +34,14 @@
 // not-found
 @use '../scss/object/project/not-found';
 
+// search
+@use '../scss/object/project/search';
+
+// result-list
+@use '../scss/object/project/result-list';
+
+// result-detail
+@use '../scss/object/project/result-detail';
+
 // utilityの読み込み
 @use '../scss/object/utility/utility';

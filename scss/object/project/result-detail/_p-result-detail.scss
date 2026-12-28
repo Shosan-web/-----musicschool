@@ -1,0 +1,230 @@
+@use '../../../foundation/variable' as *;
+@use '../../../foundation/mixin' as *;
+
+.p-result-detail {
+    padding-block: 5rem 5rem;
+    @include pc {
+        padding-block: 7rem -0.2rem;
+    }
+    &__card {}
+    &__thumbnail {
+        position: relative;
+    }
+    &__card-category {
+        // position: absolute;
+        // top: 0;
+        // left: 0;
+        // background: $font-color-attention;
+        width: 10rem;
+        // height: 3rem;
+        // font-weight: $font-weight-bold;
+        // font-size: 1.5rem;
+        // color: $font-color-secondary;
+        // display: grid;
+        // place-content: center;
+        // @include pc {
+        //     width: 8rem;
+        // }
+    }
+    // &__text {
+    //     margin-top: 3rem;
+    //     font-weight: $font-weight-bold;
+    //     font-size: 2rem;
+    //     line-height: calc( 30 / 20);
+    //     @include pc {
+    //         margin-top: 2rem;
+    //         line-height: calc( 25 / 20);
+    //     }
+    // }
+    &__card-date {
+        // display: block;
+        text-align: left;
+        // margin-top: 0.6rem;
+        // @include pc {
+        //     margin-top: 1.1rem;
+        //     font-size: 1.7rem;
+        //     line-height: calc( 30 / 17);
+        // }
+    }
+    &__card-description {
+        margin-top: 3rem;
+    }
+    &__card-text {
+        margin-top: 0;
+    }
+    &__card-detail {
+        margin-top: 2.1rem;
+        display: flex;
+        flex-direction: column;
+        row-gap: 2.8rem;
+        @include pc {
+            flex-direction: row;
+            row-gap: 0rem;
+            column-gap: 4rem;
+        }
+    }
+    &__card-profile {
+        width: 100%;
+        max-width: 40rem;
+        border-top: 0.05rem solid rgba(112, 112, 112, 1);
+        border-left: 0.05rem solid rgba(112, 112, 112, 1);
+    }
+    &__card-profile-item {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    &__card-profile-term,
+    &__card-profile-description {
+        border-bottom: 0.05rem solid rgba(112, 112, 112, 1);
+        border-right: 0.05rem solid rgba(112, 112, 112, 1);
+        padding-top: 0.7rem;
+        // ↑パーフェクトピクセルで微調整
+        padding-inline: 1rem;
+        font-size: 1.8rem;
+        line-height: calc( 30 / 18);
+    }
+    &__card-profile-term {
+        background: rgba(229, 229, 229, 1);
+        width: 12rem;
+        font-weight: $font-weight-bold;
+        @include pc {
+            width: 14rem;
+        }
+    }
+    &__card-profile-description {
+        flex: 1;
+    }
+    &__card-detail-description {
+        font-size: 1.8rem;
+        line-height: calc( 30 / 18);
+    }
+    &__post-nav {
+        margin-top: 4rem;
+        @include pc {
+            margin-top: 6rem;
+        }
+    }
+    &__post-nav-list {
+        display: flex;
+        column-gap: 2.2rem;
+        @include pc {
+            column-gap: 19.9rem;
+        }
+    }
+    &__post-nav-label {
+        background: $font-color-primary;
+        width: 100%;
+        height: 3.7rem;
+        color: $font-color-secondary;
+        font-weight: $font-weight-medium;
+        font-size: 1.7rem;
+        line-height: calc( 30 / 17);
+        display: flex;
+        align-self: center;
+        padding-top: 0.4rem;
+        @include pc {
+            width: 100%;
+        }
+        &--prev {
+            justify-content: flex-start;
+            padding-left: 2rem;
+        }
+        &--next {
+            justify-content: flex-end;
+            padding-right: 1.8rem;
+        }
+    }
+    &__post-nav-content {
+        margin-top: 1.5rem;
+        @include pc {
+            display: flex;
+            column-gap: 1.6rem;
+        }
+    }
+    &__post-nav-image {
+        margin-top: 0.1rem;
+        width: 9.8rem;
+        height: 6.8rem;
+    }
+    &__post-nav-title {
+        display: block;
+        flex: 1;
+        font-weight: $font-weight-bold;
+        font-size: 1.6rem;
+        line-height: calc( 25 / 16);
+    }
+    &__related {
+        margin-top: 6.4rem;
+        // ↑パーフェクトピクセルで微調整(デザインカンプが行間通りでなく-7px相当差し引き済み)
+        @include pc {
+            margin-top: 10.1rem;
+            // ↑パーフェクトピクセルで微調整
+        }
+    }
+    &__related-title {
+        background: $font-color-primary;
+        width: 100%;
+        height: 5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: $font-color-secondary;
+        font-weight: $font-weight-bold;
+        font-size: 1.8rem;
+        line-height: calc( 33 /18);
+        @include pc {
+            justify-content: flex-start;
+            padding-left: 3rem;
+        }
+    }
+    &__related-list {
+        margin-top: 2.046rem;   
+        display: flex;
+        flex-direction: column;
+        row-gap: 2.0695rem;
+        @include pc {
+            margin-top: 3rem;
+            row-gap: 3rem;
+        }
+    }
+    &__related-link {
+        display: flex;
+        column-gap: 2rem;
+        @include pc {
+            column-gap: 3rem;
+        }
+    }
+    &__related-image {
+        width: 16rem;
+        @include pc {
+            width: 20rem;
+        }
+    }
+    &__related-category {
+        width: 8rem;
+    }
+    &__related-description {
+        flex: 1;
+    }
+    &__related-text {
+        // margin-top: 0.854rem;
+        font-weight: $font-weight-bold;
+        font-size: 1.7rem;
+        line-height: calc( 28 / 17);
+        @include pc {
+            margin-top: 0;
+            font-size: 2rem;
+            line-height: calc( 25 / 20);
+        }
+    }
+    &__related-date {
+        display: block;
+        margin-top: 0.393rem;
+        font-size: 1.7rem;
+        line-height: calc( 30 / 17);
+        @include pc {
+            margin-top: 1.3rem;
+            margin-left: 0.4rem;
+        }
+    }
+}

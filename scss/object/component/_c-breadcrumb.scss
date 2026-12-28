@@ -9,7 +9,8 @@
     display: flex;
     align-items: flex-end;
     &--double-line {
-        padding-top: 1.5rem;
+        // padding-top: 1.5rem;
+        padding-block: 0.3rem 0.6rem;
         //２行あるとき用
     }
     @include pc {
@@ -27,8 +28,10 @@
         line-height: calc( 33 / 16);
         &--double-line {
             // line-height: calc( 20 / 16);
-            margin-top: -1rem;
+            // margin-top: -1rem;
             // ↑２行あるとき用
+            margin-top: -0.5rem;
+            line-height: calc( 20 / 16);
             @include pc {
                 margin-top: 0;
             }

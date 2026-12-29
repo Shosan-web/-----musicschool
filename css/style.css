@@ -824,6 +824,7 @@ img {
 @media (min-width: 768px) {
   .c-breadcrumb__item--double-line {
     margin-top: 0;
+    line-height: 2.0625;
   }
 }
 .c-breadcrumb__item:not(:last-of-type)::after {
@@ -2613,7 +2614,7 @@ img {
 }
 @media (min-width: 768px) {
   .p-result-detail {
-    padding-block: 7rem -0.2rem;
+    padding-block: 7rem 0;
   }
 }
 .p-result-detail__thumbnail {
@@ -2625,11 +2626,27 @@ img {
 .p-result-detail__card-date {
   text-align: left;
 }
+@media (min-width: 768px) {
+  .p-result-detail__card-date {
+    margin-top: 1.3rem;
+  }
+}
 .p-result-detail__card-description {
   margin-top: 3rem;
 }
+@media (min-width: 768px) {
+  .p-result-detail__card-description {
+    margin-top: 5rem;
+  }
+}
 .p-result-detail__card-text {
   margin-top: 0;
+}
+@media (min-width: 768px) {
+  .p-result-detail__card-text {
+    font-size: 2.5rem;
+    line-height: 1.6;
+  }
 }
 .p-result-detail__card-detail {
   margin-top: 2.1rem;
@@ -2639,6 +2656,7 @@ img {
 }
 @media (min-width: 768px) {
   .p-result-detail__card-detail {
+    margin-top: 5.5rem;
     flex-direction: row;
     row-gap: 0rem;
     -moz-column-gap: 4rem;
@@ -2651,6 +2669,11 @@ img {
   border-top: 0.05rem solid rgb(112, 112, 112);
   border-left: 0.05rem solid rgb(112, 112, 112);
 }
+@media (min-width: 768px) {
+  .p-result-detail__card-profile {
+    margin-top: 0.2rem;
+  }
+}
 .p-result-detail__card-profile-item {
   display: flex;
   flex-wrap: wrap;
@@ -2662,6 +2685,12 @@ img {
   padding-inline: 1rem;
   font-size: 1.8rem;
   line-height: 1.6666666667;
+}
+@media (min-width: 768px) {
+  .p-result-detail__card-profile-term, .p-result-detail__card-profile-description {
+    padding-top: 0.8rem;
+    padding-inline: 2rem;
+  }
 }
 .p-result-detail__card-profile-term {
   background: rgb(229, 229, 229);
@@ -2685,7 +2714,7 @@ img {
 }
 @media (min-width: 768px) {
   .p-result-detail__post-nav {
-    margin-top: 6rem;
+    margin-top: 5.8rem;
   }
 }
 .p-result-detail__post-nav-list {
@@ -2751,7 +2780,7 @@ img {
 }
 @media (min-width: 768px) {
   .p-result-detail__related {
-    margin-top: 10.1rem;
+    margin-top: 10rem;
   }
 }
 .p-result-detail__related-title {
@@ -2800,11 +2829,16 @@ img {
 }
 @media (min-width: 768px) {
   .p-result-detail__related-image {
-    width: 20rem;
+    width: 26rem;
   }
 }
 .p-result-detail__related-category {
   width: 8rem;
+}
+@media (min-width: 768px) {
+  .p-result-detail__related-category {
+    width: 10rem;
+  }
 }
 .p-result-detail__related-description {
   flex: 1;

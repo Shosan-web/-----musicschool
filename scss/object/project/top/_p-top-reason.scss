@@ -34,20 +34,20 @@
             display: flex;
         }
     }
-    &-card__image {
+    &__card-image {
         @include pc {
             aspect-ratio: calc( 350 / 247);
             max-width: 35rem;
         }
     }
-    &-card__body {
+    &__card-body {
         margin-top: 3rem;
         @include pc {
             margin-top: initial;
             flex: 1;
         }
     }
-    &-card__title {
+    &__card-title {
         padding-bottom: 0.8rem;
         border-bottom: 0.2rem solid $font-color-attention;
         font-weight: $font-weight-bold;
@@ -60,7 +60,7 @@
             line-height: calc( 33 / 22);
         }
     }
-    &-card__text {
+    &__card-text {
         padding-top: 1.7rem;
         @include pc {
             padding-top: 3.7rem;

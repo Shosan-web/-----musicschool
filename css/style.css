@@ -629,95 +629,87 @@ img {
 .c-accordion__answer--open {
   display: block;
 }
-.c-accordion__title-inner, .c-accordion__answer-inner {
+.c-accordion__button, .c-accordion__answer-inner {
   padding-block: 1.7rem 0.8rem;
   display: flex;
   align-items: center;
 }
 @media (min-width: 768px) {
-  .c-accordion__title-inner, .c-accordion__answer-inner {
+  .c-accordion__button, .c-accordion__answer-inner {
     padding-block: 1.5rem;
     padding-inline: 1.95rem 2.907rem;
   }
 }
-@media (any-hover: hover) {
-  .c-accordion__title-inner:hover, .c-accordion__answer-inner:hover {
-    cursor: pointer;
-  }
-}
-.c-accordion__title-inner--single-line, .c-accordion__answer-inner--single-line {
-  padding-block: 0.938rem 1.162rem;
-}
-@media (min-width: 768px) {
-  .c-accordion__title-inner--single-line, .c-accordion__answer-inner--single-line {
-    padding-block: 1.5rem;
-  }
-}
-.c-accordion__title-inner--single-line .c-accordion__icon, .c-accordion__answer-inner--single-line .c-accordion__icon {
-  margin-bottom: 0;
-}
-.c-accordion__answer-inner {
-  background: rgba(203, 0, 0, 0.102);
-}
-.c-accordion__button, .c-accordion__text {
-  width: 23.3rem;
-  margin-left: 2.025rem;
-}
-@media (min-width: 768px) {
-  .c-accordion__button, .c-accordion__text {
-    font-size: 1.7rem;
-    line-height: 1.7647058824;
-    flex: 1;
-    margin-left: 1rem;
-  }
-}
 .c-accordion__button {
-  margin-right: 1.881rem;
-}
-@media (min-width: 768px) {
-  .c-accordion__button {
-    margin-left: 1rem;
-  }
+  padding-block: 1.7rem 0.8rem;
+  justify-content: space-between;
+  width: 100%;
 }
 @media (any-hover: hover) {
   .c-accordion__button:hover {
     cursor: pointer;
   }
 }
-.c-accordion__text--answer {
-  font-weight: 700;
-  color: #CB0000;
+.c-accordion__button--compact {
+  padding-block: 0.938rem 1.162rem;
+}
+@media (min-width: 768px) {
+  .c-accordion__button--compact {
+    padding-block: 1.5rem;
+  }
+}
+.c-accordion__button-text, .c-accordion__text {
+  flex: 1;
+  margin-left: 2.025rem;
+}
+@media (min-width: 768px) {
+  .c-accordion__button-text, .c-accordion__text {
+    font-size: 1.7rem;
+    line-height: 1.7647058824;
+    margin-left: 1rem;
+  }
 }
 .c-accordion__icon {
   width: 3.5rem;
   height: 3.5rem;
-  align-self: center;
-  margin-bottom: 0.592rem;
+  align-items: center;
+}
+.c-accordion__button-text {
+  margin-right: 1.881rem;
 }
 @media (min-width: 768px) {
-  .c-accordion__icon {
-    margin-bottom: 0;
+  .c-accordion__button-text {
+    margin-left: 1rem;
   }
 }
 .c-accordion__arrow {
+  margin-right: 1.457rem;
+  align-items: center;
   transition: transform 0.4s;
+}
+@media (min-width: 768px) {
+  .c-accordion__arrow {
+    margin-right: 0;
+  }
 }
 .c-accordion__arrow.is-active {
   transform: rotate(-180deg);
 }
-.c-accordion__arrow--adjust {
-  margin-bottom: 1.352rem;
+.c-accordion__answer-inner {
+  background: rgba(203, 0, 0, 0.102);
 }
-@media (min-width: 768px) {
-  .c-accordion__arrow--adjust {
-    margin-bottom: initial;
-  }
+.c-accordion__text--answer {
+  margin-right: 4.7rem;
+  font-weight: 700;
+  color: #CB0000;
 }
 
-.c-card__link {
-  transition: opacity 0.4s;
+@media (min-width: 768px) {
+  .c-card__link {
+    transition: opacity 0.4s;
+  }
 }
-@media (any-hover: hover) {
+@media (min-width: 768px) and (any-hover: hover) {
   .c-card__link:hover {
     opacity: 0.7;
   }
@@ -1063,15 +1055,15 @@ img {
          column-gap: 2.388rem;
   }
 }
-.p-top-concept__items {
+.p-top-concept__item {
   display: flex;
   flex-direction: column;
 }
-.p-top-concept__items-arrow {
+.p-top-concept__item-arrow {
   height: 20.022rem;
 }
 @media (min-width: 768px) {
-  .p-top-concept__items-arrow {
+  .p-top-concept__item-arrow {
     height: 19.588rem;
   }
 }
@@ -1194,21 +1186,21 @@ img {
   }
 }
 @media (min-width: 768px) {
-  .p-top-reason-card__image {
+  .p-top-reason__card-image {
     aspect-ratio: 1.4170040486;
     max-width: 35rem;
   }
 }
-.p-top-reason-card__body {
+.p-top-reason__card-body {
   margin-top: 3rem;
 }
 @media (min-width: 768px) {
-  .p-top-reason-card__body {
+  .p-top-reason__card-body {
     margin-top: initial;
     flex: 1;
   }
 }
-.p-top-reason-card__title {
+.p-top-reason__card-title {
   padding-bottom: 0.8rem;
   border-bottom: 0.2rem solid #CB0000;
   font-weight: 700;
@@ -1216,18 +1208,18 @@ img {
   line-height: 1.5;
 }
 @media (min-width: 768px) {
-  .p-top-reason-card__title {
+  .p-top-reason__card-title {
     padding-bottom: 1rem;
     padding-left: 5rem;
     font-size: 2.2rem;
     line-height: 1.5;
   }
 }
-.p-top-reason-card__text {
+.p-top-reason__card-text {
   padding-top: 1.7rem;
 }
 @media (min-width: 768px) {
-  .p-top-reason-card__text {
+  .p-top-reason__card-text {
     padding-top: 3.7rem;
     padding-left: 5rem;
     font-size: 1.8rem;

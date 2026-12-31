@@ -52,7 +52,17 @@
             column-gap: 2.388rem;
         }
     }
-    &__items {
+    // &__items {
+    //     display: flex;
+    //     flex-direction: column;
+    //     &-arrow {
+    //         height: 20.022rem;
+    //         @include pc {
+    //             height: 19.588rem;
+    //         }
+    //     }
+    // }
+    &__item {
         display: flex;
         flex-direction: column;
         &-arrow {
@@ -61,8 +71,6 @@
                 height: 19.588rem;
             }
         }
-    }
-    &__item {
         &-english {
             text-align: end;
             font-weight: $font-weight-bold;

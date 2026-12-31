@@ -26,7 +26,7 @@
     <meta name="twitter:card" content="Summary Card">
     <meta name="twitter:site" content="@shosan260801">
 </head>
-<body>
+<body id="top">
     <!-- header -->
     <div id="container">
         <header class="l-header">
@@ -46,9 +46,7 @@
             </div>
 
             <!-- ハンバーガーボタン -->
-            <!-- <button id="js-hamburger" class="c-hamburger__button sp" type="button" aria-label="ドロワーメニューを開く"> -->
             <button id="js-hamburger" class="c-hamburger u-sp" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="header-navigation">
-            <!-- <div id="js-hamburger" class="c-hamburger u-sp"> -->
                 <!-- ラインの上下が広いけど、デザインカンプを優先する？ -->
                 <div class="c-hamburger__inner">
                     <span class="c-hamburger__line"></span>
@@ -58,7 +56,7 @@
             </button>
 
             <!-- ヘッダーナビ -->
-            <nav class="l-header__nav" id="header-navigation">
+            <nav class="l-header__nav" id="header-navigation" aria-label="メインナビゲーション">
                 <ul class="l-header__list">
                     <li>
                         <a class="l-header__link" href="./plan.html">
@@ -114,19 +112,19 @@
                             </div>
                             
                             <ul class="p-top-concept__list">
-                                <li class="p-top-concept__items">
+                                <li class="p-top-concept__item">
                                     <!-- 右の余白がテキストごとに違う -->
                                     <span class="p-top-concept__item-english p-top-concept__item-first p-top-concept__item--ef-margin-right">Enthusiasm</span>
                                     <span class="p-top-concept__item-english p-top-concept__item-second p-top-concept__item--es-margin-right">Envision</span>
                                     <span class="p-top-concept__item-english  p-top-concept__item-third p-top-concept__item--et-margin-right">Effulgent</span>
                                 </li>
-                                <li class="p-top-concept__items-arrow">
+                                <li class="p-top-concept__item-arrow">
                                     <picture>
                                         <source media="(min-width: 768px)" srcset="./images/top-concept/top-arrow-1-pc.png">
                                         <img src="./images/top-concept/top-arrow-1-sp.png" alt="上に向かっていく矢印">
                                     </picture>
                                 </li>
-                        <li class="p-top-concept__items">
+                        <li class="p-top-concept__item">
                             <span class="p-top-concept__item-japanese p-top-concept__item-first">熱狂し</span>
                             <span class="p-top-concept__item-japanese p-top-concept__item-second">想像し</span>
                             <span class="p-top-concept__item-japanese p-top-concept__item-third">輝く存在へ</span>
@@ -137,7 +135,7 @@
 
             <!-- feature -->
             <section class="p-top-feature">
-                <div class="inner">
+                <div class="l-inner">
 
                     <h2 class="c-heading c-heading--primary p-top-feature__heading">
                         音楽業界初！<br>
@@ -165,20 +163,20 @@
 
                     <ul class="p-top-reason__items">
                         <li class="p-top-reason__item">
-                            <div class="p-top-reason__card p-top-reason-card">
-                                <div class="p-top-reason-card__image">
+                            <div class="p-top-reason__card">
+                                <div class="p-top-reason__card-image">
                                     <picture>
                                         <source media="(min-width: 768px)" srcset="./images/top-reason/reason01-pc.jpg">
                                         <img src="./images/top-reason/reason01-sp.jpg" alt="ピアノの前で犬を抱え、座りこちらを向く男性講師の画像">
                                     </picture>
                                 </div>
         
-                                <div class="p-top-reason-card__body">
-                                    <h3 class="p-top-reason-card__title">
+                                <div class="p-top-reason__card-body">
+                                    <h3 class="p-top-reason__card-title">
                                         技術面はプロによるマンツーマン授業！
                                     </h3>
 
-                                    <p class="p-top-reason-card__text">
+                                    <p class="p-top-reason__card-text">
                                         第一線で活躍するプロによるマンツーマン授業で、きめ細かな技術指導が受けられます。
                                     </p>
                                 </div>
@@ -186,20 +184,20 @@
                         </li>
 
                         <li class="p-top-reason__item">
-                            <div class="p-top-reason__card p-top-reason-card">
-                                <div class="p-top-reason-card__image">
+                            <div class="p-top-reason__card">
+                                <div class="p-top-reason__card-image">
                                     <picture>
                                         <source media="(min-width: 768px)" srcset="./images/top-reason/reason02-pc.jpg">
                                         <img src="./images/top-reason/reason02-sp.jpg" alt="生徒に笑顔で提案をする女性講師の画像">
                                     </picture>
                                 </div>
         
-                                <div class="p-top-reason-card__body">
-                                    <h3 class="p-top-reason-card__title">
+                                <div class="p-top-reason__card-body">
+                                    <h3 class="p-top-reason__card-title">
                                         収益化するためのビジネスサポート！
                                     </h3>
 
-                                    <p class="p-top-reason-card__text">
+                                    <p class="p-top-reason__card-text">
                                         コンセプト設計や集客方法、マーケティングリサーチなど、音楽で稼ぎつづけるための方法やマインドセットをサポートするクラスをご用意。
                                     </p>
                                 </div>
@@ -207,20 +205,20 @@
                         </li>
 
                         <li class="p-top-reason__item">
-                            <div class="p-top-reason__card p-top-reason-card">
-                                <div class="p-top-reason-card__image">
+                            <div class="p-top-reason__card">
+                                <div class="p-top-reason__card-image">
                                     <picture>
                                         <source media="(min-width: 768px)" srcset="./images/top-reason/reason03-pc.jpg">
                                         <img src="./images/top-reason/reason03-sp.jpg" alt="ピアノの前で犬を抱え、座りこちらを向く男性講師の画像">
                                     </picture>
                                 </div>
         
-                                <div class="p-top-reason-card__body">
-                                    <h3 class="p-top-reason-card__title">
+                                <div class="p-top-reason__card-body">
+                                    <h3 class="p-top-reason__card-title">
                                         24時間365日使える練習ROOMを完備！
                                     </h3>
 
-                                    <p class="p-top-reason-card__text">
+                                    <p class="p-top-reason__card-text">
                                         一年中使える個室の練習ROOMを完備しているため、お仕事帰りや合間の時間も自由に練習が可能です。　（アプリで予約が必要です）
                                     </p>
                                 </div>
@@ -442,20 +440,20 @@
                         <dl class="c-accordion__list">
                             <div class="c-accordion__item">
                                 <dt class="c-accordion__title">
-                                    <div class="c-accordion__title-inner">
+                                    <button class="c-accordion__button" type="button" aria-expanded="false" aria-controls="answer-1">
                                         <span class="c-accordion__icon">
                                             <img src="./images/faq/faq-q.svg" alt="faqのクエスチョンマーク">
                                         </span>
-                                        <button class="c-accordion__button" type="button" aria-expanded="false" aria-controls="answer-1">
+                                        <span class="c-accordion__button-text">
                                             どのような生徒さんがどれぐらいの期間で稼いでいますか？
-                                        </button>
+                                        </span>
                                         <span class="c-accordion__arrow">
                                             <img src="./images/faq/faq-arrow.svg" alt="faqのシェブロン">
                                         </span>
-                                    </div>
+                                    </button>
                                 </dt>
 
-                                <dd class="c-accordion__answer">
+                                <dd class="c-accordion__answer" id="answer-1">
                                     <div class="c-accordion__answer-inner">
                                         <span class="c-accordion__icon">
                                             <img src="./images/faq/faq-a.svg" alt="faqのアンサーマーク">
@@ -471,20 +469,20 @@
                             <!-- ここだけanswerを初期表示しておくのがいい？ -->
                             <div class="c-accordion__item">
                                 <dt class="c-accordion__title">
-                                    <div class="c-accordion__title-inner">
+                                    <button class="c-accordion__button" type="button" aria-expanded="true" aria-controls="answer-2">
                                         <span class="c-accordion__icon">
                                             <img src="./images/faq/faq-q.svg" alt="faqのクエスチョンマーク">
                                         </span>
-                                        <button class="c-accordion__button" type="button" aria-expanded="false" aria-controls="answer-1">
+                                        <span class="c-accordion__button-text">
                                             途中でプランを変更することは可能ですか？
-                                        </button>
+                                        </span>
                                         <span class="c-accordion__arrow is-active c-accordion__arrow--adjust">
                                             <img src="./images/faq/faq-arrow.svg" alt="faqのシェブロン">
                                         </span>
-                                    </div>
+                                    </button>
                                 </dt>
-
-                                <dd class="c-accordion__answer c-accordion__answer--open">
+                                
+                                <dd class="c-accordion__answer c-accordion__answer--open" id="answer-2">
                                     <div class="c-accordion__answer-inner">
                                         <span class="c-accordion__icon">
                                             <img src="./images/faq/faq-a.svg" alt="faqのアンサーマーク">
@@ -498,20 +496,20 @@
 
                             <div class="c-accordion__item">
                                 <dt class="c-accordion__title">
-                                    <div class="c-accordion__title-inner">
+                                    <button class="c-accordion__button" type="button" aria-expanded="false" aria-controls="answer-3">
                                         <span class="c-accordion__icon">
                                             <img src="./images/faq/faq-q.svg" alt="faqのクエスチョンマーク">
                                         </span>
-                                        <button class="c-accordion__button" type="button" aria-expanded="false" aria-controls="answer-1">
+                                        <span class="c-accordion__button-text">
                                             入学金などの分割払いはできますか？
-                                        </button>
-                                        <span class="c-accordion__arrow c-accordion__arrow--adjust">
+                                        </span>
+                                        <span class="c-accordion__arrow">
                                             <img src="./images/faq/faq-arrow.svg" alt="faqのシェブロン">
                                         </span>
-                                    </div>
+                                    </button>
                                 </dt>
 
-                                <dd class="c-accordion__answer">
+                                <dd class="c-accordion__answer" id="answer-3">
                                     <div class="c-accordion__answer-inner">
                                         <span class="c-accordion__icon">
                                             <img src="./images/faq/faq-a.svg" alt="faqのアンサーマーク">
@@ -527,20 +525,20 @@
 
                             <div class="c-accordion__item">
                                 <dt class="c-accordion__title">
-                                    <div class="c-accordion__title-inner c-accordion__title-inner--single-line">
+                                    <button class="c-accordion__button c-accordion__button--compact" type="button" aria-expanded="false" aria-controls="answer-4">
                                         <span class="c-accordion__icon">
                                             <img src="./images/faq/faq-q.svg" alt="faqのクエスチョンマーク">
                                         </span>
-                                        <button class="c-accordion__button" type="button" aria-expanded="false" aria-controls="answer-1">
+                                        <span class="c-accordion__button-text">
                                             休学することも可能ですか？
-                                        </button>
+                                        </span>
                                         <span class="c-accordion__arrow">
                                             <img src="./images/faq/faq-arrow.svg" alt="faqのシェブロン">
                                         </span>
-                                    </div>
+                                    </button>
                                 </dt>
 
-                                <dd class="c-accordion__answer">
+                                <dd class="c-accordion__answer" id="answer-4">
                                     <div class="c-accordion__answer-inner">
                                         <span class="c-accordion__icon">
                                             <img src="./images/faq/faq-a.svg" alt="faqのアンサーマーク">
@@ -654,7 +652,7 @@
             <div class="l-fixed-action__inner">
                 <!-- スクロールボタン -->
                 <div class="l-fixed-action__top-button-area">
-                    <a href="#" class="l-fixed-action__top-button">
+                    <a href="#top" class="l-fixed-action__top-button">
                         <img src="./images/top-fixed-action/arrow-top.svg" alt="スクロールボタン">
                     </a>
                 </div>
@@ -672,7 +670,7 @@
                 <div class="l-footer__item">
                     
                     <div class="l-footer__nav l-footer-nav">
-                        <nav>
+                        <nav aria-label="フッターナビゲーション">
                             <ul  class="l-footer-nav__items">
                                 <li><a class="l-footer-nav__item" href="#">ホーム</a></li>
                                 <li><a class="l-footer-nav__item" href="./plan.html">料金</a></li>
